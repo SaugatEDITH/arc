@@ -1,0 +1,14 @@
+[package]
+name    = "arc-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "arc"
+path = "src/main.rs"
+
+[dependencies]
+arc-core  = { path = "../arc-core" }
+clap      = { version = "4.4", features = ["derive", "color"] }
+indicatif = "0.17"
+anyhow    = { workspace = true }

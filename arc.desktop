@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=Arc Archive Manager
+Comment=Create, extract, and manage archive files
+Exec=arc-gui %U
+Icon=package-x-generic
+Terminal=false
+Type=Application
+Categories=Utility;Archiving;
+MimeType=application/zip;application/x-zip;application/x-zip-compressed;application/x-tar;application/x-compressed-tar;application/x-bzip2-compressed-tar;application/x-xz-compressed-tar;application/gzip;application/x-bzip2;application/x-xz;application/x-7z-compressed;application/vnd.rar;
+Keywords=archive;zip;tar;gz;extract;compress;
+StartupNotify=true

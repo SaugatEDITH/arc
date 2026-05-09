@@ -1,0 +1,15 @@
+[workspace]
+members  = ["arc-core", "arc-cli", "arc-gui"]
+resolver = "2"
+
+[workspace.package]
+version  = "0.1.0"
+edition  = "2021"
+authors  = ["Your Name <you@example.com>"]
+license  = "MIT"
+
+[workspace.dependencies]
+thiserror = "1.0"
+anyhow    = "1.0"
+rayon     = "1.8"
+walkdir   = "2.4"
